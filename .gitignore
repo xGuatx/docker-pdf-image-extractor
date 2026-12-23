@@ -58,6 +58,10 @@ certs/
 *.crt
 *.pem
 
+# PDF à traiter et images produites
+input/
+output/
+
 # Temporary
 *.tmp
 *.temp
